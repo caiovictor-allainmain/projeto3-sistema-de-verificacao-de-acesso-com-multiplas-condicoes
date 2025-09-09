@@ -1,5 +1,5 @@
-let nome = prompt("digite seu nome")
-let idade = parseInt(prompt("digite sua idade")).tolowercase
+let nome = prompt("digite seu nome").toLowerCase()
+let idade = parseInt(prompt("digite sua idade"))
 
 if (idade >= 18) {alert(`Olá, ${nome}! Você tem acesso completo. Boas-vindas à plataforma!`)}
 
@@ -16,4 +16,5 @@ else if (idade >=13 && idade <= 17 ){`Acesso negado. Você pode participar do no
 else {
     alert(`Acesso negado. O conteúdo é exclusivo para maiores de 18 anos.`)
     
+
 }
